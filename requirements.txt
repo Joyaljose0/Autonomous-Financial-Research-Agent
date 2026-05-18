@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+openai
+requests
+pandas
+numpy
+chromadb
+sentence-transformers
+yfinance
+beautifulsoup4
+sec-edgar-downloader
+textblob
+tenacity
+pydantic
